@@ -1,0 +1,22 @@
+<?php
+
+    $produto = ['batata', 'Banana', 'Manga', 'Maça'];
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <ul>
+        <li><?= $produto[0] ?></li>
+        <li><?= $produto[1] ?></li>
+        <li><?= $produto[2] ?></li>
+        <li><?= $produto[3] ?></li>
+    </ul>
+</body>
+</html>
